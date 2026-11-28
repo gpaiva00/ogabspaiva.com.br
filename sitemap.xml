@@ -28,4 +28,12 @@
         <loc>https://ogabspaiva.com.br/granulay/</loc>
         <priority>0.6</priority>
     </url>
+    <url>
+        <loc>https://ogabspaiva.com.br/privacidade/</loc>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://ogabspaiva.com.br/privacy/</loc>
+        <priority>0.5</priority>
+    </url>
 </urlset>
