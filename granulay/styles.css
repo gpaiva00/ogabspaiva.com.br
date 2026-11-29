@@ -68,6 +68,8 @@ body:has(.granulay-page) {
     overflow-y: auto;
     scroll-snap-align: start;
     scroll-snap-stop: always;
+    /* espaço para o indicador fixo no rodapé (pílula + safe-area do iPhone) */
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
 }
 
 .granulay-hero {
