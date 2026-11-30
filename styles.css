@@ -340,19 +340,9 @@ h1 {
     color: inherit;
 }
 
-.project--gira {
-    --project-glow-core: rgba(88, 56, 184, 0.48);
-    --project-glow-halo: rgba(24, 136, 136, 0.3);
-}
-
 .project--granulay {
     --project-glow-core: rgba(24, 104, 216, 0.38);
     --project-glow-halo: rgba(88, 152, 248, 0.26);
-}
-
-.project--minpoker {
-    --project-glow-core: rgba(24, 168, 136, 0.42);
-    --project-glow-halo: rgba(8, 248, 248, 0.24);
 }
 
 .project--tiberius {
@@ -366,19 +356,9 @@ h1 {
         --project-glow-halo: rgba(200, 148, 126, 0.1);
     }
 
-    .project--gira {
-        --project-glow-core: rgba(132, 104, 255, 0.42);
-        --project-glow-halo: rgba(42, 178, 178, 0.22);
-    }
-
     .project--granulay {
         --project-glow-core: rgba(76, 142, 255, 0.34);
         --project-glow-halo: rgba(112, 172, 255, 0.18);
-    }
-
-    .project--minpoker {
-        --project-glow-core: rgba(42, 198, 160, 0.34);
-        --project-glow-halo: rgba(64, 236, 224, 0.18);
     }
 
     .project--tiberius {
