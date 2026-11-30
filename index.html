@@ -40,10 +40,10 @@
             content="#111111"
             media="(prefers-color-scheme: dark)"
         />
-        <link rel="icon" href="/assets/profile/gabriel-paiva.jpg" />
+        <link rel="icon" href="assets/profile/gabriel-paiva.jpg" />
         <link
             rel="preload"
-            href="/assets/profile/gabriel-paiva.jpg"
+            href="assets/profile/gabriel-paiva.jpg"
             as="image"
         />
         <link rel="manifest" href="/manifest.json" />
@@ -1065,7 +1065,7 @@
                 >
                     <a
                         class="project project--granulay"
-                        href="/granulay/index.html"
+                        href="granulay/index.html"
                         aria-label="Abrir Granulay"
                     >
                         <img
@@ -1116,7 +1116,7 @@
                 >
                     <a
                         class="project article"
-                        href="/miniapps/arvore-de-arquivos/index.html"
+                        href="miniapps/arvore-de-arquivos/index.html"
                         aria-label="Abrir Árvore de Arquivos"
                     >
                         <span class="article-mark" aria-hidden="true">
@@ -1149,7 +1149,7 @@
 
                     <a
                         class="project article"
-                        href="/miniapps/cnpj/index.html"
+                        href="miniapps/cnpj/index.html"
                         aria-label="Abrir CNPJ"
                     >
                         <span class="article-mark" aria-hidden="true">
@@ -1191,7 +1191,7 @@
                 >
                     <a
                         class="project article"
-                        href="/artigos/como-organizo-minha-vida-digital/index.html"
+                        href="artigos/como-organizo-minha-vida-digital/index.html"
                         aria-label="Abrir artigo Como organizo minha vida digital"
                     >
                         <span class="article-mark" aria-hidden="true">
@@ -1339,65 +1339,7 @@
                 </div>
             </section>
 
-            
-        </main>
-        <script>
-            const tabs = document.querySelectorAll("[data-tab]");
-            const panels = document.querySelectorAll("[data-panel]");
-
-            const activateTab = (tab, focusTab = false) => {
-                tabs.forEach((item) => {
-                    const isSelected = item === tab;
-                    item.classList.toggle("is-active", isSelected);
-                    item.setAttribute("aria-selected", String(isSelected));
-                    item.tabIndex = isSelected ? 0 : -1;
-                });
-
-                panels.forEach((panel) => {
-                    const isSelected = panel.dataset.panel === tab.dataset.tab;
-                    panel.classList.toggle("is-active", isSelected);
-                    panel.setAttribute("aria-hidden", String(!isSelected));
-                });
-
-                if (focusTab) {
-                    tab.focus();
-                }
-            };
-
-            tabs.forEach((tab, index) => {
-                tab.addEventListener("click", () => {
-                    activateTab(tab);
-                });
-
-                tab.addEventListener("keydown", (event) => {
-                    if (
-                        !["ArrowLeft", "ArrowRight", "Home", "End"].includes(
-                            event.key,
-                        )
-                    ) {
-                        return;
-                    }
-
-                    event.preventDefault();
-                    const lastIndex = tabs.length - 1;
-                    const nextIndex =
-                        event.key === "Home"
-                            ? 0
-                            : event.key === "End"
-                              ? lastIndex
-                              : event.key === "ArrowRight"
-                                ? index === lastIndex
-                                    ? 0
-                                    : index + 1
-                                : index === 0
-                                  ? lastIndex
-                                  : index - 1;
-
-                    activateTab(tabs[nextIndex], true);
-                });
-            });
-        </script>
-    <!-- footer:start -->
+        <!-- footer:start -->
             <footer class="footer">
                 <nav aria-label="Links de contato e redes sociais">
                     <a
@@ -1540,6 +1482,63 @@
                     </a>
                 </nav>
             </footer>
+<!-- footer:end -->
+        </main>
+        <script>
+            const tabs = document.querySelectorAll("[data-tab]");
+            const panels = document.querySelectorAll("[data-panel]");
 
-<!-- footer:end --></body>
+            const activateTab = (tab, focusTab = false) => {
+                tabs.forEach((item) => {
+                    const isSelected = item === tab;
+                    item.classList.toggle("is-active", isSelected);
+                    item.setAttribute("aria-selected", String(isSelected));
+                    item.tabIndex = isSelected ? 0 : -1;
+                });
+
+                panels.forEach((panel) => {
+                    const isSelected = panel.dataset.panel === tab.dataset.tab;
+                    panel.classList.toggle("is-active", isSelected);
+                    panel.setAttribute("aria-hidden", String(!isSelected));
+                });
+
+                if (focusTab) {
+                    tab.focus();
+                }
+            };
+
+            tabs.forEach((tab, index) => {
+                tab.addEventListener("click", () => {
+                    activateTab(tab);
+                });
+
+                tab.addEventListener("keydown", (event) => {
+                    if (
+                        !["ArrowLeft", "ArrowRight", "Home", "End"].includes(
+                            event.key,
+                        )
+                    ) {
+                        return;
+                    }
+
+                    event.preventDefault();
+                    const lastIndex = tabs.length - 1;
+                    const nextIndex =
+                        event.key === "Home"
+                            ? 0
+                            : event.key === "End"
+                              ? lastIndex
+                              : event.key === "ArrowRight"
+                                ? index === lastIndex
+                                    ? 0
+                                    : index + 1
+                                : index === 0
+                                  ? lastIndex
+                                  : index - 1;
+
+                    activateTab(tabs[nextIndex], true);
+                });
+            });
+        </script>
+    </body>
 </html>
