@@ -6,7 +6,9 @@
     "packageManager": "bun@1.2.15",
     "scripts": {
         "dev": "bun scripts/dev-server.js",
-        "vercel:dev": "vercel dev"
+        "vercel:dev": "vercel dev",
+        "footer:inject": "node scripts/footer.js",
+        "footer:check": "node scripts/footer.js --check"
     },
     "dependencies": {
         "@vercel/blob": "^2.3.3",
