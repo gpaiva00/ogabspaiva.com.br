@@ -105,6 +105,13 @@ a {
     padding: 22px 0 64px;
 }
 
+/* Rodapé na mesma largura e margem do index (620px centralizado). */
+.footer {
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .site-nav {
     display: flex;
     justify-content: space-between;

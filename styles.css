@@ -434,6 +434,9 @@ h1 {
 .footer {
     display: flex;
     flex-wrap: wrap;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
     gap: 14px 22px;
     padding-top: 26px;
     color: var(--muted);
