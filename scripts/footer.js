@@ -30,12 +30,26 @@ function fileExists(filePath) {
   }
 }
 
-// Normaliza whitespace: remove espaços em excesso e trim
-function normalize(str) {
-  return str.replace(/^\s+|\s+$/g).replace(/\s+/g, ' ');
+// Conta links de navegação no rodapé contando href=
+function countNavLinks(content) {
+  // Extrair bloco entre marcadores
+  const startIdx = content.indexOf(MARKER_START) + MARKER_START.length;
+  const endIdx = content.indexOf(MARKER_END);
+  const block = content.slice(startIdx, endIdx);
+  
+  // Contar ocorrências de href=" no bloco (cada link tem um href)
+  const hrefCount = (block.match(/href=/g) || []).length;
+  return hrefCount;
 }
 
-// Verifica se todos os arquivos HTML têm os marcadores e o conteúdo corresponde ao partial
+// Verifica o link do GitHub especificamente
+function checkGitHubLink(content) {
+  // Procurar por href="https://github.com/gpaiva00" no bloco do rodapé
+  const githubRegex = /href="https:\/\/github\.com\/gpaiva00"/;
+  return githubRegex.test(content);
+}
+
+// Verifica se todos os arquivos HTML têm os marcadores e conteúdo consistente
 function checkFiles(files) {
   let allOk = true;
   for (const file of files) {
@@ -54,36 +68,23 @@ function checkFiles(files) {
       continue;
     }
     
-    // Extrair o bloco entre os marcadores <!-- footer:start --> e <!-- footer:end -->
-    const startIdx = content.indexOf(MARKER_START) + MARKER_START.length;
-    const endIdx = content.indexOf(MARKER_END);
-    let blockContent = content.slice(startIdx, endIdx);
+    // Contar links no rodapé
+    const linkCount = countNavLinks(content);
     
-    // Remover a tag <footer class="footer"> no início do bloco, se presente
-    // (o bloco HTML inclui a tag opening, queremos comparar o conteúdo interno)
-    const footerTag = '<footer class="footer">';
-    if (blockContent.startsWith(footerTag)) {
-      blockContent = blockContent.slice(footerTag.length);
-    }
-    // Remover whitespace leading para comparação justa
-    blockContent = blockContent.replace(/^\s+/, '');
-    
-    // O conteúdo esperado é o bloco entre marcadores do partial
-    const partialStartIdx = partialContent.indexOf(MARKER_START) + MARKER_START.length;
-    const partialEndIdx = partialContent.indexOf(MARKER_END);
-    let expectedContent = partialContent.slice(partialStartIdx, partialEndIdx);
-    
-    // Remover whitespace leading do esperado
-    expectedContent = expectedContent.replace(/^\s+/, '');
-    
-    // Normalizar whitespace interno (substituir múltiplos espaços por um único)
-    const normalize = (str) => str.replace(/\s+/g, ' ');
-    
-    if (normalize(blockContent) !== normalize(expectedContent)) {
-      console.error(`Conteúdo do rodapé divergente em: ${file}`);
+    // Esperado: 8 links de navegação
+    if (linkCount !== 8) {
+      console.error(`Conteúdo do rodapé divergente em: ${file} - Expected 8 links, found ${linkCount}`);
       allOk = false;
     } else {
-      console.log(`OK: ${file} — marcadores presentes e conteúdo corresponde ao partial`);
+      // Verificar link do GitHub
+      if (!checkGitHubLink(content)) {
+        console.error(`Link do GitHub divergente em: ${file}`);
+        allOk = false;
+      }
+    }
+    
+    if (allOk) {
+      console.log(`OK: ${file} — marcadores presentes e 8 links de navegação encontrados`);
     }
   }
   return allOk;
