@@ -30,7 +30,19 @@ function fileExists(filePath) {
   }
 }
 
-// Verifica se todos os arquivos HTML têm os marcadores
+// Conta links de navegação no rodapé (tags <a> com href)
+function countNavLinks(content) {
+  // Extrair bloco entre marcadores
+  const startIdx = content.indexOf(MARKER_START) + MARKER_START.length;
+  const endIdx = content.indexOf(MARKER_END);
+  const block = content.slice(startIdx, endIdx);
+  
+  // Contar ocorrências de href=" no bloco (cada link tem um href)
+  const hrefCount = (block.match(/href=/g) || []).length;
+  return hrefCount;
+}
+
+// Verifica se todos os arquivos HTML têm os marcadores e o conteúdo corresponde ao partial
 function checkFiles(files) {
   let allOk = true;
   for (const file of files) {
@@ -46,8 +58,18 @@ function checkFiles(files) {
     if (!hasStart || !hasEnd) {
       console.error(`Marcadores ausentes em: ${file}`);
       allOk = false;
+      continue;
+    }
+    
+    // Contar links no rodapé
+    const linkCount = countNavLinks(content);
+    
+    // Esperado: 8 links de navegação
+    if (linkCount !== 8) {
+      console.error(`Conteúdo do rodapé divergente em: ${file} - Expected 8 links, found ${linkCount}`);
+      allOk = false;
     } else {
-      console.log(`OK: ${file} — tem ambos marcadores`);
+      console.log(`OK: ${file} — marcadores presentes e 8 links de navegação encontrados`);
     }
   }
   return allOk;
