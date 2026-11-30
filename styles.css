@@ -443,12 +443,13 @@ h1 {
 .footer nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 14px 22px;
+    gap: 14px 28px;
 }
 
 .footer a {
     display: inline-flex;
     align-items: center;
+    gap: 8px;
     min-height: 48px;
     text-decoration: underline;
     text-decoration-color: transparent;
