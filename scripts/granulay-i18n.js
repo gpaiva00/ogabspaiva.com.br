@@ -8,7 +8,7 @@
                 subtitle: "Beautify your Mac screen",
                 description:
                     "Brings authentic vintage grain texture to your Mac in real-time. Experience the warmth of analog visuals with modern convenience — your screen will never look the same.",
-                downloadMacAppStore: "Download on the Mac App Store",
+                downloadMac: "Download for Mac",
             },
             features: {
                 title: "Crafted for You",
@@ -54,7 +54,7 @@
                 subtitle: "Transforme a tela do seu Mac",
                 description:
                     "Traga a autêntica textura de grão vintage para o seu Mac em tempo real. Experimente o calor dos visuais analógicos com a conveniência moderna — sua tela nunca mais será a mesma.",
-                downloadMacAppStore: "Baixe na Mac App Store",
+                downloadMac: "Baixar para Mac",
             },
             features: {
                 title: "Feito para Você",
