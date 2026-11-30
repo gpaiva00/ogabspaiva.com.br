@@ -311,6 +311,49 @@ body:has(.granulay-page) {
     opacity: 0.6;
 }
 
+.granulay-install {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 640px);
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    gap: 18px;
+    text-align: left;
+    color: var(--gl-muted);
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+.granulay-install h2 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.75rem, 1.5rem + 1.2vw, 2.5rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: var(--gl-text);
+}
+
+.granulay-install p {
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.granulay-install ol {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+    /* os números já vêm no texto dos passos */
+    list-style: none;
+}
+
+.granulay-install li {
+    overflow-wrap: break-word;
+}
+
 .granulay-scroll-indicator {
     position: fixed;
     bottom: max(16px, env(safe-area-inset-bottom));

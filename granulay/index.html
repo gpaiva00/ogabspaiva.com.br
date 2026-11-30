@@ -52,11 +52,11 @@
             "description": "Adicione um efeito granular vintage customizável ao seu Mac. Textura nostálgica e atmosfera retrô única em tempo real.",
             "offers": {
                 "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "BRL"
+                "price": "9",
+                "priceCurrency": "USD"
             },
             "url": "https://ogabspaiva.com.br/granulay/",
-            "downloadUrl": "https://github.com/gpaiva00/granulay-releases/releases/download/v2.2.0-2002000/Granulay-2.2.0-2002000.dmg"
+            "downloadUrl": "https://github.com/gpaiva00/granulay-releases/releases/latest/download/Granulay.dmg"
         }
         </script>
     </head>
@@ -90,18 +90,24 @@
 
                         <a
                             class="granulay-cta"
-                            id="download-mac-app-store-btn"
-                            href="https://github.com/gpaiva00/granulay-releases/releases/download/v2.2.0-2002000/Granulay-2.2.0-2002000.dmg"
+                            id="download-granulay-btn"
+                            href="https://github.com/gpaiva00/granulay-releases/releases/latest/download/Granulay.dmg"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
                             <svg
                                 viewBox="0 0 24 24"
-                                fill="currentColor"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
                                 xmlns="http://www.w3.org/2000/svg"
                                 aria-hidden="true"
                             >
-                                <path d="M17.3006 14.996C17.3184 12.352 19.5312 11.0336 19.6384 10.976C18.4512 9.248 16.616 8.9568 15.9864 8.928C14.4176 8.768 12.9248 9.8528 12.1336 9.8528C11.3256 9.8528 10.0576 8.9408 8.7616 8.9568C7.0728 8.9808 5.5176 9.9488 4.656 11.4544C2.868 14.568 4.2048 19.16 5.952 21.68C6.8056 22.9104 7.8208 24.2672 9.1728 24.2192C10.4912 24.1664 10.9896 23.3856 12.5536 23.3856C14.0952 23.3856 14.5432 24.2192 15.936 24.1952C17.3824 24.1664 18.288 22.8864 19.1216 21.6608C20.0832 20.2544 20.48 18.9104 20.5024 18.8464C20.4688 18.8352 17.2688 17.6048 17.3006 14.996ZM15.1568 6.7888C15.8696 5.9232 16.3456 4.7184 16.2128 3.52C15.176 3.5632 13.9168 4.2128 13.1552 5.0992C12.468 5.8944 11.8592 7.1264 12.012 8.3104C13.16 8.3984 14.3632 7.72 15.1568 6.7888Z" />
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
                             </svg>
                             <span data-i18n="hero.downloadMac">Baixar para Mac</span>
                         </a>
@@ -178,7 +184,25 @@
                     </div>
                 </section>
 
-                <section class="granulay-section" id="section-2" aria-label="Contact">
+                <section class="granulay-section" id="section-2" aria-label="Como instalar">
+                    <div class="granulay-install">
+                        <h2 data-i18n="install.title">Como instalar</h2>
+                        <p data-i18n="install.requirements">Requisitos: macOS 13 ou mais novo, em Mac Intel ou Apple Silicon. O download é grátis e o app tem 7 dias de teste, sem cartão.</p>
+                        <ol>
+                            <li data-i18n="install.steps.0">1. No site, clique no botão de download. O download do arquivo Granulay.dmg começa.</li>
+                            <li data-i18n="install.steps.1">2. Aguarde o download terminar.</li>
+                            <li data-i18n="install.steps.2">3. Abra o arquivo baixado e arraste o Granulay para a pasta Aplicativos. Este passo é obrigatório.</li>
+                            <li data-i18n="install.steps.3">4. Abra a pasta Aplicativos e abra o Granulay por lá, nunca direto do .dmg ou da pasta Downloads.</li>
+                            <li data-i18n="install.steps.4">5. O macOS vai avisar que o app não pode ser verificado. Feche a mensagem sem mover o app para o Lixo. Depois vá em Ajustes do Sistema &gt; Privacidade e Segurança, role até o aviso do Granulay e clique em "Abrir Mesmo Assim". O macOS pode pedir sua senha.</li>
+                        </ol>
+                        <p data-i18n="install.firstContact">Primeiro contato: depois de abrir, o Granulay não aparece no Dock. Procure o ícone dele na barra de menus, no alto da tela. O teste de 7 dias começa na primeira abertura, sem cartão e sem cadastro. O menu mostra quantos dias faltam.</p>
+                        <p data-i18n="install.trialEnd">Quando o teste termina, o efeito e a música lo-fi param. O menu, a compra, a ativação e a atualização continuam funcionando. Para usar o efeito de novo, compre a licença de US$ 9 no botão "Comprar" do app ou na janela que abre no fim do teste. O pagamento é pelo Gumroad e a chave de licença chega no recibo por e-mail. Cole a chave no campo de ativação do app. Sem internet, a licença já ativada continua valendo neste Mac.</p>
+                        <p data-i18n="install.update">Para atualizar: clique no ícone do Granulay na barra de menus e escolha "Procurar atualizações…". Se aparecer "O app não pode ser atualizado se ele estiver aberto do local onde foi baixado", feche o app, confirme que ele está em Aplicativos e abra de novo.</p>
+                        <p data-i18n="install.note">Observação: o app não é notarizado pela Apple, então o aviso do passo 5 é esperado.</p>
+                    </div>
+                </section>
+
+                <section class="granulay-section" id="section-3" aria-label="Contact">
                     <div class="granulay-footer-section">
                         <h2 data-i18n="footer.title">Entre em Contato</h2>
                         <a
@@ -207,6 +231,7 @@
                 <button class="granulay-dot is-active" data-section="0" aria-label="Seção 1"></button>
                 <button class="granulay-dot" data-section="1" aria-label="Seção 2"></button>
                 <button class="granulay-dot" data-section="2" aria-label="Seção 3"></button>
+                <button class="granulay-dot" data-section="3" aria-label="Seção 4"></button>
                 <button type="button" class="granulay-nav-btn granulay-nav-next" aria-label="Próxima seção">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
                 </button>
