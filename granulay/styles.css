@@ -257,6 +257,14 @@ body:has(.granulay-page) {
     color: var(--gl-muted);
 }
 
+/* Tema claro: o texto pequeno dos recursos usa a mesma mistura das outras seções (contraste > 4,5:1). */
+@media (prefers-color-scheme: light) {
+    .granulay-feature-desc,
+    .granulay-coming-soon {
+        color: color-mix(in srgb, var(--gl-muted) 65%, var(--gl-text));
+    }
+}
+
 .granulay-footer-section {
     display: flex;
     flex-direction: column;

@@ -16,27 +16,27 @@
                 items: [
                     {
                         title: "Grain Intensity",
-                        description: "From subtle to full-blown. Fine-tune the texture to match your aesthetic preference.",
+                        description: "From subtle to full-on, instantly.",
                     },
                     {
-                        title: "Grain Styles",
-                        description: "Choose from fine, medium, or coarse. Each style is a different analog era.",
+                        title: "Fine Grain",
+                        description: "One fine grain, no other styles.",
                     },
                     {
-                        title: "Keep Brightness",
-                        description: "Texture without dimming. Your screen stays vibrant while gaining character.",
+                        title: "Static or Animated",
+                        description: "Still like a photo, or animated like an old projector.",
                     },
                     {
-                        title: "Static or Animated Grain",
-                        description: "Pick a still grain for a photographic texture, or animated for that old-projector flicker.",
+                        title: "Turn It On and Off",
+                        description: "From the menu bar, without opening settings.",
                     },
                     {
-                        title: "Matte Mode",
-                        description: "A matte finish that softens reflections and gives your screen a proper analog-film look.",
+                        title: "Check for Updates",
+                        description: "Look for new versions from the app menu.",
                     },
                     {
                         title: "Built-in Lo-Fi Station",
-                        description: "Relaxing lo-fi music directly in the app. Set the mood while you work.",
+                        description: "Relaxing lo-fi music in the app. Set the mood while you work.",
                     },
                 ],
                 comingSoonLabel: "Coming soon",
@@ -94,23 +94,23 @@
                 items: [
                     {
                         title: "Intensidade do Grão",
-                        description: "De sutil a intenso. Ajuste a textura para combinar com sua preferência estética.",
+                        description: "De sutil a intenso, na hora.",
                     },
                     {
-                        title: "Estilos de Grão",
-                        description: "Escolha entre fino, médio ou grosso. Cada estilo é uma era analógica diferente.",
+                        title: "Grão fino",
+                        description: "Um grão fino, sem outros estilos.",
                     },
                     {
-                        title: "Manter Brilho",
-                        description: "Textura sem escurecer. Sua tela permanece vibrante enquanto ganha personalidade.",
+                        title: "Estático ou Animado",
+                        description: "Parado como foto ou animado como projetor.",
                     },
                     {
-                        title: "Grão Estático ou Animado",
-                        description: "Escolha entre um grão parado, tipo textura fotográfica, ou animado, com vida de projetor antigo.",
+                        title: "Liga e desliga na hora",
+                        description: "Pela barra de menus, sem abrir ajustes.",
                     },
                     {
-                        title: "Modo Fosco",
-                        description: "Um acabamento fosco que suaviza reflexos e dá à sua tela aquela cara de filme analógico.",
+                        title: "Procure atualizações",
+                        description: "Confira versões novas pelo menu do app.",
                     },
                     {
                         title: "Estação Lo-Fi Integrada",
