@@ -518,3 +518,23 @@ body:has(.granulay-page) {
         padding: 60px 20px;
     }
 }
+/* Janelas baixas: o hero encolhe para o CTA não ficar sob a pílula fixa. */
+@media (max-height: 880px) {
+    .granulay-hero {
+        justify-content: safe center;
+        padding: 24px 20px;
+    }
+
+    .granulay-hero-subtitle,
+    .granulay-logo-wrap {
+        margin-bottom: 16px;
+    }
+
+    .granulay-logo {
+        max-height: min(36vh, calc(100dvh - 450px));
+    }
+
+    .granulay-hero-desc {
+        margin-bottom: 24px;
+    }
+}
