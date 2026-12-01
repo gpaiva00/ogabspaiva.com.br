@@ -186,19 +186,82 @@
 
                 <section class="granulay-section" id="section-2" aria-label="Como instalar">
                     <div class="granulay-install">
-                        <h2 data-i18n="install.title">Como instalar</h2>
-                        <p data-i18n="install.requirements">Requisitos: macOS 13 ou mais novo, em Mac Intel ou Apple Silicon. O download é grátis e o app tem 7 dias de teste, sem cartão.</p>
-                        <ol>
-                            <li data-i18n="install.steps.0">1. No site, clique no botão de download. O download do arquivo Granulay.dmg começa.</li>
-                            <li data-i18n="install.steps.1">2. Aguarde o download terminar.</li>
-                            <li data-i18n="install.steps.2">3. Abra o arquivo baixado e arraste o Granulay para a pasta Aplicativos. Este passo é obrigatório.</li>
-                            <li data-i18n="install.steps.3">4. Abra a pasta Aplicativos e abra o Granulay por lá, nunca direto do .dmg ou da pasta Downloads.</li>
-                            <li data-i18n="install.steps.4">5. O macOS vai avisar que o app não pode ser verificado. Feche a mensagem sem mover o app para o Lixo. Depois vá em Ajustes do Sistema &gt; Privacidade e Segurança, role até o aviso do Granulay e clique em "Abrir Mesmo Assim". O macOS pode pedir sua senha.</li>
+                        <div class="granulay-install-head">
+                            <h2 class="granulay-install-intro" data-i18n="install.intro">Cinco passos para instalar no Mac.</h2>
+                            <p class="granulay-install-requirement" data-i18n="install.requirement">Requer macOS 13 ou mais recente.</p>
+                        </div>
+                        <ol class="granulay-install-steps">
+                            <li class="granulay-install-step" tabindex="0" data-i18n-aria="install.steps.0.label" aria-label="Passo 1 de 5: Baixe o app. Baixe o Granulay.dmg.">
+                                <span class="granulay-install-num" aria-hidden="true">1</span>
+                                <svg class="granulay-install-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                                    <path d="M3 8.5h18" />
+                                    <path d="M12 11v5.5" />
+                                    <path d="m9.3 13.8 2.7 2.7 2.7-2.7" />
+                                </svg>
+                                <span class="granulay-install-copy">
+                                    <span class="granulay-install-title" data-i18n="install.steps.0.title">Baixe o app</span>
+                                    <span class="granulay-install-support" data-i18n="install.steps.0.support">Baixe o Granulay.dmg</span>
+                                </span>
+                            </li>
+                            <li class="granulay-install-step" tabindex="0" data-i18n-aria="install.steps.1.label" aria-label="Passo 2 de 5: Arraste para Aplicativos. Para a pasta Aplicativos.">
+                                <span class="granulay-install-num" aria-hidden="true">2</span>
+                                <svg class="granulay-install-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="1.5" y="1.5" width="8" height="8" rx="2.6" />
+                                    <circle cx="5.5" cy="5.5" r="1.9" />
+                                    <path d="M10.2 6.2 13.8 9.8" />
+                                    <path d="M11.4 9.8h2.4V7.4" />
+                                    <path d="M12.8 13h4l1.2 1.8h4.5V21h-9.7z" />
+                                </svg>
+                                <span class="granulay-install-copy">
+                                    <span class="granulay-install-title" data-i18n="install.steps.1.title">Arraste para Aplicativos</span>
+                                    <span class="granulay-install-support" data-i18n="install.steps.1.support">Para a pasta Aplicativos</span>
+                                </span>
+                            </li>
+                            <li class="granulay-install-step" tabindex="0" data-i18n-aria="install.steps.2.label" aria-label="Passo 3 de 5: Abra pelo menu bar. Não aparece no Dock.">
+                                <span class="granulay-install-num" aria-hidden="true">3</span>
+                                <svg class="granulay-install-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="1" y="3.4" width="22" height="4.4" rx="1.4" />
+                                    <rect x="3.6" y="4.9" width="2" height="1.6" rx="0.6" />
+                                    <rect x="18.4" y="4.9" width="2" height="1.6" rx="0.6" />
+                                    <rect x="9" y="1.6" width="6" height="8" rx="2.2" />
+                                    <circle cx="12" cy="5.6" r="1.6" />
+                                </svg>
+                                <span class="granulay-install-copy">
+                                    <span class="granulay-install-title" data-i18n="install.steps.2.title">Abra pelo menu bar</span>
+                                    <span class="granulay-install-support" data-i18n="install.steps.2.support">Não aparece no Dock</span>
+                                </span>
+                            </li>
+                            <li class="granulay-install-step" tabindex="0" data-i18n-aria="install.steps.3.label" aria-label="Passo 4 de 5: Abrir Mesmo Assim. Em Privacidade e Segurança.">
+                                <span class="granulay-install-num" aria-hidden="true">4</span>
+                                <svg class="granulay-install-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="3.5" width="20" height="17" rx="2.6" />
+                                    <path d="M5.6 8h8" />
+                                    <rect x="5.4" y="13" width="6.2" height="3.6" rx="1" />
+                                    <rect x="12.6" y="13" width="6.2" height="3.6" rx="1" fill="currentColor" stroke="none" />
+                                </svg>
+                                <span class="granulay-install-copy">
+                                    <span class="granulay-install-title" data-i18n="install.steps.3.title">Abrir Mesmo Assim</span>
+                                    <span class="granulay-install-support" data-i18n="install.steps.3.support">Em Privacidade e Segurança</span>
+                                </span>
+                            </li>
+                            <li class="granulay-install-step" tabindex="0" data-i18n-aria="install.steps.4.label" aria-label="Passo 5 de 5: Ative a licença. Chave no recibo do Gumroad.">
+                                <span class="granulay-install-num" aria-hidden="true">5</span>
+                                <svg class="granulay-install-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4.5 3.5h9V18l-1.8-1-1.8 1-1.8-1-1.8 1-1.8-1z" />
+                                    <path d="M7 7.2h4.2" />
+                                    <path d="M7 10.2h4.2" />
+                                    <circle cx="17.8" cy="8.4" r="2.4" />
+                                    <path d="M17.8 10.8v5.4" />
+                                    <path d="M17.8 13.4h2.2" />
+                                </svg>
+                                <span class="granulay-install-copy">
+                                    <span class="granulay-install-title" data-i18n="install.steps.4.title">Ative a licença</span>
+                                    <span class="granulay-install-support" data-i18n="install.steps.4.support">Chave no recibo do Gumroad</span>
+                                </span>
+                            </li>
                         </ol>
-                        <p data-i18n="install.firstContact">Primeiro contato: depois de abrir, o Granulay não aparece no Dock. Procure o ícone dele na barra de menus, no alto da tela. O teste de 7 dias começa na primeira abertura, sem cartão e sem cadastro. O menu mostra quantos dias faltam.</p>
-                        <p data-i18n="install.trialEnd">Quando o teste termina, o efeito e a música lo-fi param. O menu, a compra, a ativação e a atualização continuam funcionando. Para usar o efeito de novo, compre a licença de US$ 9 no botão "Comprar" do app ou na janela que abre no fim do teste. O pagamento é pelo Gumroad e a chave de licença chega no recibo por e-mail. Cole a chave no campo de ativação do app. Sem internet, a licença já ativada continua valendo neste Mac.</p>
-                        <p data-i18n="install.update">Para atualizar: clique no ícone do Granulay na barra de menus e escolha "Procurar atualizações…". Se aparecer "O app não pode ser atualizado se ele estiver aberto do local onde foi baixado", feche o app, confirme que ele está em Aplicativos e abra de novo.</p>
-                        <p data-i18n="install.note">Observação: o app não é notarizado pela Apple, então o aviso do passo 5 é esperado.</p>
+                        <p class="granulay-install-footer" data-i18n="install.footer">Teste grátis por 7 dias. Depois, US$ 9.</p>
                     </div>
                 </section>
 
