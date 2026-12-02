@@ -243,12 +243,14 @@ body:has(.granulay-page) {
 .granulay-coming-soon {
     display: inline-flex;
     align-items: center;
+    flex: 0 0 auto;
     padding: 2px 8px;
     border: 1px solid var(--gl-border);
     background: var(--gl-background);
     font-size: 0.7rem;
     color: var(--gl-muted);
     letter-spacing: 0.02em;
+    white-space: nowrap;
 }
 
 .granulay-feature-desc {
