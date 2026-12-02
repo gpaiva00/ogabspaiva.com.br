@@ -71,7 +71,7 @@
                         label: "Step 5 of 5: Activate your license. Key in the Gumroad receipt.",
                     },
                 ],
-                footer: "Free 7-day trial. Then a US$ 9 license.",
+                footer: "Free 7-day trial, no card. Then a one-time license with lifetime access, for one Mac.",
             },
             footer: {
                 title: "Get in Touch",
@@ -149,7 +149,7 @@
                         label: "Passo 5 de 5: Ative a licença. Chave no recibo do Gumroad.",
                     },
                 ],
-                footer: "Teste grátis por 7 dias. Depois, US$ 9.",
+                footer: "Teste grátis por 7 dias, sem cartão. Depois, licença de pagamento único, com acesso vitalício, para um Mac.",
             },
             footer: {
                 title: "Entre em Contato",
